@@ -1,0 +1,20 @@
+import random #importation de aleatoire
+verbe = ("danse", "mange", "explose", "chante", "dévore", "embrasse", "court", "pleure", "invente", "écrase", "chatouille", "dessine", "hurle", "cuisine", "s'envole", "transforme", "épouse", "ridiculise", "kidnappe", "philosophe")
+
+adjectif = ("ridicule", "gigantesque", "invisible", "gluant", "majestueux", "hilarant", "mystérieux", "fluorescent", "poilu", "dégoûtant", "élégant", "bruyant", "minuscule", "explosif", "magique", "bizarre", "croustillant")
+
+sujet = ("un éléphant", "une girafe", "le président", "ma grand-mère", "un extraterrestre", "le facteur", "une sorcière", "un pirate", "le voisin", "une licorne", "un robot", "le boulanger", "un dinosaure", "la reine", "un clown")
+
+nompropre = ("Napoléon", "Cléopâtre", "Batman", "Zorro", "Mona Lisa", "Gandalf", "Sherlock Holmes", "Astérix", "Dark Vador", "Madame de Pompadour", "Einstein", "Picasso", "Merlin", "Shrek", "Jeanne d'Arc")
+
+lieu = ("sur la Lune", "dans un placard", "au fond de l'océan", "sous le lit", "dans un sous-marin", "sur la Tour Eiffel", "dans un chaudron", "au sommet d'un volcan", "dans le métro", "sur un nuage", "au marché", "dans une bibliothèque hantée")
+
+maniere = ("avec une cuillère", "en dansant la salsa", "pendant l'apocalypse", "tous les mardis", "en chantant faux", "à minuit pile", "sans faire exprès", "en costume de bain", "à reculons", "en pleine tempête")
+#chaque liste a ete cree 
+verbe1 = random.choice(verbe)  
+adjectif1 = random.choice(adjectif)
+sujet1 = random.choice(sujet)
+nompropre1 = random.choice(nompropre)
+lieu1 = random.choice(lieu)
+maniere1 = random.choice(maniere)
+print(sujet1,adjectif1,verbe1,nompropre1,lieu1, maniere1,)

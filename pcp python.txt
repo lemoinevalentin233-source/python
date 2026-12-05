@@ -1,0 +1,21 @@
+import random
+pcp = ("pierre","ciseaux",'papier')
+ia = random.choice(pcp) 
+
+reponse = input("pierre-feuille-ciseaux?")
+if reponse == ia : 
+    print("egalite")
+
+elif reponse == "pierre" and ia == "ciseaux":
+    print("Tu as gagné, pierre bat ciseaux !")
+
+elif reponse == "ciseaux" and ia == "papier":
+    print("Tu as gagné, ciseaux bat papier !")
+
+elif reponse == "papier" and ia == "pierre":
+    print("Tu as gagné, papier bat pierre !")
+else :
+    print("tu as perdu !")
+
+print("l'ia avait choisi ")
+print(ia)
